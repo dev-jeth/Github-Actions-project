@@ -32,15 +32,5 @@ A modern, full-stack e-commerce application built with **Django REST Framework**
 - **Docker** - Containerized development
 - **PostgreSQL** - Production-ready database
 - **Automated Testing** - Backend and frontend tests
-## 🏗️ Architecture
-ecommerce-app/
-├── apps/
-│ ├── backend/ # Django REST API
-│ └── frontend/ # Next.js frontend
-├── packages/
-│ └── shared/ # Shared types & utilities
-├── docker/ # Docker configuration
-├── .github/
-│ └── workflows/ # GitHub Actions
-└── docker-compose.yml # Development environment
+
 
